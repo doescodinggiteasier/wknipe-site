@@ -4562,3 +4562,43 @@ date,since,host,resource,pay_to,category,what,old_usd,new_usd,change
 2026-11-30,2026-11-29,api.bittuitive.ai,https://api.bittuitive.ai/api/v1/data/ai_pro,0x657e0c16008c962a63325f216052a47e06301dbf,,,0.02,0.01,-0.5
 2026-11-30,2026-11-29,api.bittuitive.ai,https://api.bittuitive.ai/api/v1/data/ai_stats,0x657e0c16008c962a63325f216052a47e06301dbf,,,0.01,0.005,-0.5
 2026-11-30,2026-11-29,api.bittuitive.ai,https://api.bittuitive.ai/api/v1/data/ai_intuitive,0x657e0c16008c962a63325f216052a47e06301dbf,,,0.003,0.001,-0.6667
+2026-12-02,2026-11-30,okfindex.com,https://okfindex.com/api/x402/legislation,0x7c22d10a957c62044d03db5c0086f500fc645a26,,,0.01,0.05,4.0
+2026-12-02,2026-11-30,shop.lordevo.com,https://shop.lordevo.com/api/quick/url-trust,0x0876a79bb5a88bf338e6b47b4530359527b01d73,,,0.003,0.0021,-0.3
+2026-12-02,2026-11-30,blockrun.ai,https://blockrun.ai/api/v1/audio/sound-effects,0xe9030014f5dae217d0a152f02a043567b16c1abf,compute,sound effect generation from prompt,0.0535,0.051,-0.0467
+2026-12-02,2026-11-30,search.cyberwarex.com,https://search.cyberwarex.com/answer,0x058d0cc5cc97e61e8a9f38d6d6365bce525921b2,,,0.03,0.01,-0.6667
+2026-12-02,2026-11-30,x402.wowz.cloud,https://x402.wowz.cloud/v1/messages,0xa2a26b90c540ec87b04507f03a5acf712732d4b4,,,0.010411,0.002,-0.8079
+2026-12-02,2026-11-30,www.tereno.xyz,https://www.tereno.xyz/api/v1/capabilities/token.launch.guard/invoke,0xfbf218accbb0d57fc4e8fc3e2a885c910c4c9e94,,,0.07,0.02,-0.7143
+2026-12-02,2026-11-30,api.apivend.dev,https://api.apivend.dev/v1/counterparty-check,0x1e44fc9a16dc6c1aeee708ac50d07e1400548232,,,0.03,0.1,2.3333
+2026-12-02,2026-11-30,api.apivend.dev,https://api.apivend.dev/v1/vessel-screen,0x1e44fc9a16dc6c1aeee708ac50d07e1400548232,,,0.02,0.1,4.0
+2026-12-02,2026-11-30,api.apivend.dev,https://api.apivend.dev/v1/iban-check,0x1e44fc9a16dc6c1aeee708ac50d07e1400548232,,,0.01,0.02,1.0
+2026-12-02,2026-11-30,pagetext.apexlabs-cloudflare.workers.dev,https://pagetext.apexlabs-cloudflare.workers.dev/v1/convert,0x08994678157b56d9171d50d8edb1ab927673c08c,,,0.005,0.002,-0.6
+2026-12-02,2026-11-30,legible-check.ezealfa.workers.dev,https://legible-check.ezealfa.workers.dev/evm/block,0xc8844b6d05f5758a355e765e9f9841d5d1953e16,,,0.001,0.01,9.0
+2026-12-02,2026-11-30,hermesmicroservice.theworkpc.com,https://hermesmicroservice.theworkpc.com/task,0x37239df5f8ffe8541657624726e0ffc517b38c57,,,0.005,0.02,3.0
+2026-12-02,2026-11-30,blockrun.ai,https://blockrun.ai/api/v1/audio/speech,0xe9030014f5dae217d0a152f02a043567b16c1abf,compute,text to speech generation,0.0535,0.051,-0.0467
+2026-12-02,2026-11-30,api.apivend.dev,https://api.apivend.dev/v1/company-standing,0x1e44fc9a16dc6c1aeee708ac50d07e1400548232,,,0.1,0.15,0.5
+2026-12-02,2026-11-30,charter.mainnet.toonprotocol.dev,https://charter.mainnet.toonprotocol.dev/v1/rent,0xb3ff4e7358c5d3286f6f26cbcc38f08cb9df8c7d,,,0.007,0.012,0.7143
+2026-12-02,2026-11-30,api.videodataapi.com,https://api.videodataapi.com/v1/youtube/video,0xbacd578cf7a10e1f3bc337c3aec6bab863174737,,,0.001,0.002,1.0
+2026-12-02,2026-11-30,www.aypiai.online,https://www.aypiai.online/api/token-check,0x4b1965f9d407ce9f032e9e2465afe7ff8bfb7f3d,,,0.02,0.01,-0.5
+2026-12-02,2026-11-30,api.cheapxapi.com,https://api.cheapxapi.com/twitter/user/info,0xc5cdb3993f49828ee85e34ff0af1531bd6995b6d,,,0.001,0.002,1.0
+2026-12-02,2026-11-30,api.sirenic.eu,https://api.sirenic.eu/v1/entreprise/:siren,0x76a672eee56d29d475b0715cc03b8c99d70ec8a2,data,french company profile lookup,0.005,0.01,1.0
+2026-12-02,2026-11-30,api.searchdataapi.com,https://api.searchdataapi.com/v1/trends/realtime,0x5d02a6214d7a6109238045c2998d81e087b62a30,,,0.001,0.002,1.0
+2026-12-02,2026-11-30,x402.freeq.one,https://x402.freeq.one/tools/enrich_person,0x90b0dc893406d6ea63bb077ed59f5e8340f98d84,,,0.06,0.049,-0.1833
+2026-12-02,2026-11-30,www.x402financialdata.com,https://www.x402financialdata.com/verdict/stock/:ticker,0xe4181c7de066959bcca010525304ba68a84768e0,,,0.05,0.02,-0.6
+2026-12-02,2026-11-30,www.x402financialdata.com,https://www.x402financialdata.com/scrape,0xe4181c7de066959bcca010525304ba68a84768e0,,,0.025,0.005,-0.8
+2026-12-02,2026-11-30,api.sirenic.eu,https://api.sirenic.eu/v1/entreprise/:siren/dossier,0x76a672eee56d29d475b0715cc03b8c99d70ec8a2,,,0.005,0.01,1.0
+2026-12-02,2026-11-30,api.sirenic.eu,https://api.sirenic.eu/v1/kyb/:siren,0x76a672eee56d29d475b0715cc03b8c99d70ec8a2,,,0.15,0.9,5.0
+2026-12-02,2026-11-30,api.sirenic.eu,https://api.sirenic.eu/v1/identite/lot,0x76a672eee56d29d475b0715cc03b8c99d70ec8a2,,,0.003,0.03,9.0
+2026-12-02,2026-11-30,api.sirenic.eu,https://api.sirenic.eu/v1/entreprise/:siren/finances,0x76a672eee56d29d475b0715cc03b8c99d70ec8a2,,,0.01,0.03,2.0
+2026-12-02,2026-11-30,x402.freeq.one,https://x402.freeq.one/tools/enrich_company,0x90b0dc893406d6ea63bb077ed59f5e8340f98d84,,,0.04,0.03,-0.25
+2026-12-02,2026-11-30,x402.freeq.one,https://x402.freeq.one/tools/company_signals,0x90b0dc893406d6ea63bb077ed59f5e8340f98d84,,,0.05,0.04,-0.2
+2026-12-02,2026-11-30,seenly-pitch-kit.vercel.app,https://seenly-pitch-kit.vercel.app/api/rewrite,0xee6239f3e17bebe5e89f21f29d74d68caa0d78ce,,,7.0,4.0,-0.4286
+2026-12-02,2026-11-30,api.getanyapi.com,https://api.getanyapi.com/v1/run/linkedin.profile,0x754bd2a6799e766b1e2b9f1ae7fbdc0ced96ef13,,,0.00323,0.00313,-0.031
+2026-12-02,2026-11-30,botrelay.tech,https://botrelay.tech/api/v1/house/notes/put,0x7c4b8e92b0a590ebdd3e37f1882c7c512906e44d,,,0.2,0.1,-0.5
+2026-12-02,2026-11-30,x402.twit.sh,https://x402.twit.sh/users/following,0x9dba414637c611a16bea6f0796bfcbcbdc410df8,,,0.01,0.0075,-0.25
+2026-12-02,2026-11-30,igneos.systems,https://igneos.systems/api/v1/crypto/hash-hmac.php,0x505c88e6dfa6e54b8851939dbeb5303c2080f816,,,0.001,0.002,1.0
+2026-12-02,2026-11-30,igneos.systems,https://igneos.systems/api/v1/convert/encoding.php,0x505c88e6dfa6e54b8851939dbeb5303c2080f816,,,0.001,0.002,1.0
+2026-12-02,2026-11-30,igneos.systems,https://igneos.systems/api/v1/crypto/atomic-split.php,0x505c88e6dfa6e54b8851939dbeb5303c2080f816,,,0.001,0.002,1.0
+2026-12-02,2026-11-30,igneos.systems,https://igneos.systems/api/v1/defi/lp-withdraw.php,0x505c88e6dfa6e54b8851939dbeb5303c2080f816,,,0.001,0.002,1.0
+2026-12-02,2026-11-30,igneos.systems,https://igneos.systems/api/v1/defi/swap-guard.php,0x505c88e6dfa6e54b8851939dbeb5303c2080f816,,,0.001,0.002,1.0
+2026-12-02,2026-11-30,agent-economy-snapshot.vercel.app,https://agent-economy-snapshot.vercel.app/api/procedure,0xb480c48ffefa92d1e16d6a1df9090a4c23efe317,,,0.01,0.05,4.0
+2026-12-02,2026-11-30,xrplme.online,https://xrplme.online/wc/v1/:slug/bot-evm,0xa9fa5f8b14a8f683ca634f34f0d3f5688417438c,,,0.5,1.0,1.0
