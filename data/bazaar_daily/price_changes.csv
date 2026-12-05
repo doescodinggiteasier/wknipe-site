@@ -4741,3 +4741,73 @@ date,since,host,resource,pay_to,category,what,old_usd,new_usd,change
 2026-12-04,2026-12-03,api.getanyapi.com,https://api.getanyapi.com/v1/run/tiktok.profile_videos,0x754bd2a6799e766b1e2b9f1ae7fbdc0ced96ef13,,,0.0014,0.00149,0.0643
 2026-12-04,2026-12-03,api.getanyapi.com,https://api.getanyapi.com/v1/run/instagram.profile,0x754bd2a6799e766b1e2b9f1ae7fbdc0ced96ef13,,,0.00154,0.00144,-0.0649
 2026-12-04,2026-12-03,www.omenz.org,https://www.omenz.org/api/tollbooth/v1/token/check,0x1bd3aaa92243e3d4352bdce07050aec6fcf5e840,,,0.005,0.008,0.6
+2026-12-05,2026-12-04,anywaypossible.com,https://anywaypossible.com/api/base-balance,0xe5690d37805107c56f6195e65a262b234e0e5e75,data,wallet balance lookup,0.001,0.01,9.0
+2026-12-05,2026-12-04,orchard-data.letom1176.workers.dev,https://orchard-data.letom1176.workers.dev/api/market-brief,0xc863b1c6658971ca427e90665dccce90a41a2bc2,,,0.01,0.005,-0.5
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-stable-health,0xfb5625d44be488414606773244f0de35410b2f39,data,stablecoin health metrics,0.007475,0.007476,0.0001
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-world-clock,0xfb5625d44be488414606773244f0de35410b2f39,data,world time and timezone lookup,0.007475,0.007476,0.0001
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-gas-tracker,0xfb5625d44be488414606773244f0de35410b2f39,data,crypto gas fees and mempool,0.007475,0.007476,0.0001
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-network-stats,0xfb5625d44be488414606773244f0de35410b2f39,data,blockchain network statistics lookup,0.007475,0.007476,0.0001
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-address-validator,0xfb5625d44be488414606773244f0de35410b2f39,compute,validate blockchain address format,0.007475,0.007476,0.0001
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-wallet-portfolio,0xfb5625d44be488414606773244f0de35410b2f39,data,crypto wallet portfolio balance,0.007475,0.007476,0.0001
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-swap-quote,0xfb5625d44be488414606773244f0de35410b2f39,other,defi swap quote and pricing,0.007475,0.007476,0.0001
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-crypto-prices,0xfb5625d44be488414606773244f0de35410b2f39,data,live crypto prices and market data,0.007473,0.007476,0.0004
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-market-summary,0xfb5625d44be488414606773244f0de35410b2f39,data,crypto market data lookup,0.007473,0.007476,0.0004
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-price-feed,0xfb5625d44be488414606773244f0de35410b2f39,data,crypto price feed,0.007473,0.007476,0.0004
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-token-audit,0xfb5625d44be488414606773244f0de35410b2f39,data,token security and risk audit,0.007473,0.007476,0.0004
+2026-12-05,2026-12-04,amanchain-relay.gitajhd.workers.dev,https://amanchain-relay.gitajhd.workers.dev/api/x402/aman-geo-ip,0xfb5625d44be488414606773244f0de35410b2f39,data,ip geolocation and asn lookup,0.007475,0.007476,0.0001
+2026-12-05,2026-12-04,api.getanyapi.com,https://api.getanyapi.com/v1/run/twitter.search,0x754bd2a6799e766b1e2b9f1ae7fbdc0ced96ef13,,,0.00146,0.00139,-0.0479
+2026-12-05,2026-12-04,api.awesomefee.com,https://api.awesomefee.com/x402/v1/tron/bandwidth,0x16dde7b0a9b092c4dd985af5d9ca04e389b3c87e,,,0.001263,0.001139,-0.0982
+2026-12-05,2026-12-04,mpp-compat.fmf-x402.workers.dev,https://mpp-compat.fmf-x402.workers.dev/openweather/geocode,0xb2070a4a874e7141e551890a3642bf7b24a1a148,,,0.001,0.001006,0.006
+2026-12-05,2026-12-04,mpp-docs.fmf-x402.workers.dev,https://mpp-docs.fmf-x402.workers.dev/mpp/url/metadata,0xb2070a4a874e7141e551890a3642bf7b24a1a148,,,0.001,0.001006,0.006
+2026-12-05,2026-12-04,agentconcierge.biz,https://agentconcierge.biz/api/necklaces/cve-incident-brief/run,0xcae8da283bad53d1e315261e5b787d043b3e20ee,,,0.020009,0.020354,0.0172
+2026-12-05,2026-12-04,mpp-research.fmf-x402.workers.dev,https://mpp-research.fmf-x402.workers.dev/mpp/papers/search,0xb2070a4a874e7141e551890a3642bf7b24a1a148,,,0.002,0.00125,-0.375
+2026-12-05,2026-12-04,mcp.digitalway.de,https://mcp.digitalway.de/v1/trump-xi-putin-summit/intel,0xc4cc6b0974daa3f0924800c1775b45a1947a4596,,,0.005,0.01,1.0
+2026-12-05,2026-12-04,shop.obols.net,https://shop.obols.net/snapshot/x402-demand,0x932f750f468988822a0c8490e1bda503bc7613ac,,,0.25,0.5,1.0
+2026-12-05,2026-12-04,api.awesomefee.com,https://api.awesomefee.com/x402/v1/tron/send,0x16dde7b0a9b092c4dd985af5d9ca04e389b3c87e,,,0.4446,0.493948,0.111
+2026-12-05,2026-12-04,api.awesomefee.com,https://api.awesomefee.com/x402/v1/tron/activate,0x16dde7b0a9b092c4dd985af5d9ca04e389b3c87e,,,0.31317,0.29854,-0.0467
+2026-12-05,2026-12-04,api.awesomefee.com,https://api.awesomefee.com/x402/v1/tron/energy,0x16dde7b0a9b092c4dd985af5d9ca04e389b3c87e,,,0.443976,0.49413,0.113
+2026-12-05,2026-12-04,api.loyalspark.online,https://api.loyalspark.online/x402-gateway/merchant-profile,0x40a8cdd6a10ec1a8cb3dfb2834675e7a2cf4ad8b,,,0.005,0.001,-0.8
+2026-12-05,2026-12-04,agent402.tools,https://agent402.tools/api/meta,0xabf4fabd7c416fb67202e5f9002389fc75e2a9d0,,,0.002,0.001,-0.5
+2026-12-05,2026-12-04,api.getanyapi.com,https://api.getanyapi.com/v1/run/tiktok.search_keyword,0x754bd2a6799e766b1e2b9f1ae7fbdc0ced96ef13,,,0.00133,0.0013,-0.0226
+2026-12-05,2026-12-04,agent402.tools,https://agent402.tools/api/skill/subtitle-pipeline,0xabf4fabd7c416fb67202e5f9002389fc75e2a9d0,,,0.03,0.028,-0.0667
+2026-12-05,2026-12-04,agent402.tools,https://agent402.tools/api/wallet-pnl,0xabf4fabd7c416fb67202e5f9002389fc75e2a9d0,,,0.02,0.009,-0.55
+2026-12-05,2026-12-04,agent402.tools,https://agent402.tools/api/wallet-positions,0xabf4fabd7c416fb67202e5f9002389fc75e2a9d0,,,0.01,0.004,-0.6
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/kpi,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.036,0.01,-0.7222
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/catalyst,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.036,0.01,-0.7222
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/retry-budget,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/receipt-batch,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/manifest-validate,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/manifest-lint,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/loop-check,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/html-to-md,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/gh-user,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/gas-oracle,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.003,0.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/gas-forecast,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/decode-tx,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/base-telemetry,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/api-health,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/agent-ingest,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,api.getanyapi.com,https://api.getanyapi.com/v1/run/reddit.search,0x754bd2a6799e766b1e2b9f1ae7fbdc0ced96ef13,,,0.00134,0.00133,-0.0075
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/compute-availability,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.1,0.05,-0.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/multi-leg-optimizer,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.15,0.02,-0.8667
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/wallet-intel,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.05,0.01,-0.8
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/trust/check,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.02,0.01,-0.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/regcheck,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.018,0.01,-0.4444
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/pr-review,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/pr-docs,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/mcp-shim,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/map-schema,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/localize,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/cron-webhook,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.012,0.01,-0.1667
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/compact,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/abi-gen,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/wiki-pack,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/risk-grade,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/prices,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/nl-sql,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/audit-claims,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.031185,0.01,-0.6793
+2026-12-05,2026-12-04,relay.imagiolabs.com,https://relay.imagiolabs.com/token-meter,0xcdd03e4def16d1327295163580a67794a8b8fb9d,,,0.002,0.005,1.5
+2026-12-05,2026-12-04,x402.llnuvemlocal.com.br,https://x402.llnuvemlocal.com.br/v1/embeddings,0x62e641b751f8909111ee5b58465d78827d693c34,,,0.002,0.001,-0.5
+2026-12-05,2026-12-04,qr-api-production-1836.up.railway.app,https://qr-api-production-1836.up.railway.app/generate/basic,0xffc458db291b4abce020fe3de4f91f2770e537b1,compute,generate qr code from text,0.001,0.002,1.0
+2026-12-05,2026-12-04,apexfaucet.xyz,https://apexfaucet.xyz/api/x402/image-generate,0xd334ab5151c624cada654854e2879903dc4217ed,,,0.01,0.005,-0.5
+2026-12-05,2026-12-04,www.omenz.org,https://www.omenz.org/api/tollbooth/v1/phone/check,0x1bd3aaa92243e3d4352bdce07050aec6fcf5e840,,,0.002,0.008,3.0
