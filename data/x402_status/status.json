@@ -1,14 +1,14 @@
 {
- "built": "2026-12-07",
- "latest_day": "2026-12-07",
- "days": 68,
+ "built": "2026-12-08",
+ "latest_day": "2026-12-08",
+ "days": 69,
  "user_agent": "wknipe-x402-status/1.0 (+https://wknipe.com/x402/status/; one unpaid request per endpoint per day)",
  "scope_latest": {
-  "endpoints_listed": 47031,
-  "sellers_with_buyers_listed": 469,
-  "endpoints_of_sellers_with_buyers": 26720,
-  "priority_checked_today": 1688,
-  "rotating_checked_today": 2312,
+  "endpoints_listed": 45792,
+  "sellers_with_buyers_listed": 466,
+  "endpoints_of_sellers_with_buyers": 25529,
+  "priority_checked_today": 1675,
+  "rotating_checked_today": 2325,
   "caps": {
    "per_seller_daily": 5,
    "per_host_daily": 60,
@@ -17,63 +17,63 @@
  },
  "latest": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "scope": "all",
    "checked": 4000,
-   "hosts": 1403,
-   "responds": 0.9958,
-   "valid_402": 0.9395,
-   "price_match_of_valid": 0.9438,
-   "payto_match_of_valid": 0.9879,
-   "median_latency_ms": 254,
-   "p90_latency_ms": 657
+   "hosts": 1360,
+   "responds": 0.9992,
+   "valid_402": 0.9527,
+   "price_match_of_valid": 0.9315,
+   "payto_match_of_valid": 0.9849,
+   "median_latency_ms": 211,
+   "p90_latency_ms": 613
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "scope": "priority",
-   "checked": 1688,
-   "hosts": 596,
-   "responds": 0.9982,
-   "valid_402": 0.9514,
-   "price_match_of_valid": 0.9744,
-   "payto_match_of_valid": 0.9932,
-   "median_latency_ms": 235,
-   "p90_latency_ms": 625
+   "checked": 1675,
+   "hosts": 594,
+   "responds": 0.9994,
+   "valid_402": 0.9522,
+   "price_match_of_valid": 0.9736,
+   "payto_match_of_valid": 0.9937,
+   "median_latency_ms": 205,
+   "p90_latency_ms": 617
   }
  ],
- "endpoints_7d": 19050,
+ "endpoints_7d": 20741,
  "failure_reasons_7d": [
   [
    "HTTP 400",
-   402
+   438
   ],
   [
    "HTTP 404",
-   192
+   210
   ],
   [
    "HTTP 405",
-   80
+   87
   ],
   [
    "HTTP 200",
-   63
+   68
   ],
   [
    "HTTP 500",
-   62
-  ],
-  [
-   "HTTP 530",
-   43
-  ],
-  [
-   "no response (URLError)",
-   39
+   64
   ],
   [
    "HTTP 406",
-   39
+   46
+  ],
+  [
+   "no response (URLError)",
+   40
+  ],
+  [
+   "HTTP 530",
+   38
   ],
   [
    "no response (TimeoutError)",
@@ -81,15 +81,15 @@
   ],
   [
    "402 without parseable accepts",
-   27
+   29
   ],
   [
    "HTTP 503",
-   26
+   23
   ],
   [
    "HTTP 502",
-   23
+   21
   ]
  ]
 }
