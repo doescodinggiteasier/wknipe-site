@@ -1,14 +1,14 @@
 {
- "built": "2026-12-11",
- "latest_day": "2026-12-11",
- "days": 72,
+ "built": "2026-12-12",
+ "latest_day": "2026-12-12",
+ "days": 73,
  "user_agent": "wknipe-x402-status/1.0 (+https://wknipe.com/x402/status/; one unpaid request per endpoint per day)",
  "scope_latest": {
-  "endpoints_listed": 50062,
-  "sellers_with_buyers_listed": 459,
-  "endpoints_of_sellers_with_buyers": 27166,
-  "priority_checked_today": 1714,
-  "rotating_checked_today": 2286,
+  "endpoints_listed": 50582,
+  "sellers_with_buyers_listed": 458,
+  "endpoints_of_sellers_with_buyers": 27272,
+  "priority_checked_today": 1719,
+  "rotating_checked_today": 2281,
   "caps": {
    "per_seller_daily": 5,
    "per_host_daily": 60,
@@ -17,71 +17,71 @@
  },
  "latest": [
   {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "scope": "all",
    "checked": 4000,
-   "hosts": 1365,
-   "responds": 0.984,
-   "valid_402": 0.946,
-   "price_match_of_valid": 0.941,
-   "payto_match_of_valid": 0.9721,
-   "median_latency_ms": 161,
-   "p90_latency_ms": 537
+   "hosts": 1333,
+   "responds": 0.9872,
+   "valid_402": 0.942,
+   "price_match_of_valid": 0.9387,
+   "payto_match_of_valid": 0.9754,
+   "median_latency_ms": 205,
+   "p90_latency_ms": 585
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "scope": "priority",
-   "checked": 1714,
-   "hosts": 593,
-   "responds": 0.9802,
-   "valid_402": 0.9376,
-   "price_match_of_valid": 0.9744,
+   "checked": 1719,
+   "hosts": 585,
+   "responds": 0.9831,
+   "valid_402": 0.9383,
+   "price_match_of_valid": 0.9714,
    "payto_match_of_valid": 0.9907,
-   "median_latency_ms": 126,
-   "p90_latency_ms": 467
+   "median_latency_ms": 202,
+   "p90_latency_ms": 578
   }
  ],
- "endpoints_7d": 20731,
+ "endpoints_7d": 20730,
  "failure_reasons_7d": [
   [
    "HTTP 400",
-   403
+   386
   ],
   [
    "HTTP 404",
-   211
+   197
   ],
   [
    "no response (URLError)",
-   125
+   143
   ],
   [
    "HTTP 200",
-   81
-  ],
-  [
-   "HTTP 405",
-   73
+   83
   ],
   [
    "HTTP 500",
-   66
+   72
+  ],
+  [
+   "HTTP 405",
+   69
   ],
   [
    "HTTP 530",
    41
   ],
   [
-   "402 without parseable accepts",
-   32
+   "HTTP 503",
+   33
   ],
   [
-   "HTTP 503",
-   25
+   "402 without parseable accepts",
+   30
   ],
   [
    "HTTP 406",
-   25
+   20
   ],
   [
    "HTTP 401",
@@ -89,7 +89,7 @@
   ],
   [
    "HTTP 422",
-   15
+   13
   ]
  ]
 }
