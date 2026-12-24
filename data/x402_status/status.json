@@ -1,12 +1,12 @@
 {
- "built": "2026-12-23",
- "latest_day": "2026-12-23",
- "days": 76,
+ "built": "2026-12-24",
+ "latest_day": "2026-12-24",
+ "days": 77,
  "user_agent": "wknipe-x402-status/1.0 (+https://wknipe.com/x402/status/; one unpaid request per endpoint per day)",
  "scope_latest": {
-  "endpoints_listed": 52084,
+  "endpoints_listed": 53761,
   "sellers_with_buyers_listed": 448,
-  "endpoints_of_sellers_with_buyers": 21367,
+  "endpoints_of_sellers_with_buyers": 20584,
   "priority_checked_today": 1687,
   "rotating_checked_today": 2313,
   "caps": {
@@ -17,55 +17,55 @@
  },
  "latest": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "scope": "all",
    "checked": 4000,
-   "hosts": 1305,
-   "responds": 1.0,
-   "valid_402": 0.9525,
-   "price_match_of_valid": 0.9278,
-   "payto_match_of_valid": 0.9871,
-   "median_latency_ms": 200,
-   "p90_latency_ms": 569
+   "hosts": 1292,
+   "responds": 0.9985,
+   "valid_402": 0.949,
+   "price_match_of_valid": 0.939,
+   "payto_match_of_valid": 0.9876,
+   "median_latency_ms": 260,
+   "p90_latency_ms": 637
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "scope": "priority",
    "checked": 1687,
-   "hosts": 575,
-   "responds": 1.0,
-   "valid_402": 0.9555,
-   "price_match_of_valid": 0.9621,
-   "payto_match_of_valid": 0.9926,
-   "median_latency_ms": 206,
-   "p90_latency_ms": 551
+   "hosts": 578,
+   "responds": 0.9964,
+   "valid_402": 0.9538,
+   "price_match_of_valid": 0.9682,
+   "payto_match_of_valid": 0.9925,
+   "median_latency_ms": 260,
+   "p90_latency_ms": 618
   }
  ],
- "endpoints_7d": 19352,
+ "endpoints_7d": 19396,
  "failure_reasons_7d": [
   [
    "HTTP 400",
-   363
+   394
   ],
   [
    "HTTP 404",
-   175
+   177
   ],
   [
    "no response (URLError)",
-   136
+   125
   ],
   [
    "HTTP 200",
-   67
-  ],
-  [
-   "HTTP 405",
-   35
+   64
   ],
   [
    "402 without parseable accepts",
-   32
+   35
+  ],
+  [
+   "HTTP 405",
+   27
   ],
   [
    "HTTP 503",
@@ -73,23 +73,23 @@
   ],
   [
    "HTTP 530",
+   18
+  ],
+  [
+   "HTTP 403",
    16
   ],
   [
    "HTTP 422",
-   15
+   16
   ],
   [
-   "HTTP 403",
-   12
+   "HTTP 410",
+   14
   ],
   [
    "HTTP 500",
-   12
-  ],
-  [
-   "HTTP 401",
-   9
+   13
   ]
  ]
 }
